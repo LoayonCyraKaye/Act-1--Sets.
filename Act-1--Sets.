@@ -1,0 +1,66 @@
+numbers = [1, 2, 2, 3, 4, 4, 5]
+
+unique = set(numbers)
+
+print(unique)
+
+#Output: (1, 2, 3, 4, 5)
+act 2-
+
+fruits =
+
+("apple", "banana")
+
+fruits.add("orange") # Add
+
+"orange"
+
+fruits.remove("banana")
+
+# Remove
+
+"banana
+
+print(fruits)
+
+#Output: ('apple', 'orange')
+act 3-
+
+A = (1, 2, 3)
+
+B= (3, 4, 5)
+
+#Find:
+
+#union
+
+#intersection
+
+A = (1, 2, 3)
+
+B= (3, 4, 5)
+
+Union (1, 2, 3, 4, 5) (everything)
+
+Interser
+
+(3) (only shared)
+act 4-
+
+classA =
+
+("John", "Ana", "Mark"}
+
+classB = {"Ana", "Mark", "Liza"}
+
+# Students in BOTH classes
+
+Intersection
+
+print(classA & classB)
+
+# Output: {Ana', 'Mark'}
+
+# ALL students - Union print(classA | classB)
+
+# Output: (John', 'Ana', 'Mark', 'Liza'}
